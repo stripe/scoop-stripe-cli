@@ -1,19 +1,19 @@
 {
-    "version": "1.56.2",
+    "version": "1.56.3",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.2/stripe_1.56.2_windows_i386.zip",
+            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_windows_i386.zip",
             "bin": [
                 "stripe.exe"
             ],
-            "hash": "42f45d50c07c9a2f3bfc161e8ddcabee2fc293aeb4332ff960fc38d4fad69ef5"
+            "hash": "d8dc04a250dc5f3cdb423f892a6b0795a395bc02a331c64d6a5ccf160e0cda68"
         },
         "64bit": {
-            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.2/stripe_1.56.2_windows_x86_64.zip",
+            "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_windows_x86_64.zip",
             "bin": [
                 "stripe.exe"
             ],
-            "hash": "e23bff1a7277eac818f57c9554a6ee76fbcefbba965915d7c1b383ca8398fedb"
+            "hash": "fc6827977da082ee6d51d3a886a77d69149591273d1e175fdef280701fc9d44c"
         }
     },
     "homepage": "https://stripe.com",
